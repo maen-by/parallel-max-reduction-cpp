@@ -1,0 +1,308 @@
+the number of elements 1
+
+Serial   Max = 962009794
+Time = 0 microseconds
+
+Parallel Max = 962009794
+Time = 0 microseconds
+
+builtin Max = 962009794
+Time = 0 microseconds
+
+the number of elements 2
+
+Serial   Max = 980453498
+Time = 0 microseconds
+
+Parallel Max = 980453498
+Time = 0 microseconds
+
+builtin Max = 980453498
+Time = 0 microseconds
+
+the number of elements 4
+
+Serial   Max = 960906851
+Time = 0 microseconds
+
+Parallel Max = 960906851
+Time = 0 microseconds
+
+builtin Max = 960906851
+Time = 0 microseconds
+
+the number of elements 8
+
+Serial   Max = 976789590
+Time = 0 microseconds
+
+Parallel Max = 976789590
+Time = 0 microseconds
+
+builtin Max = 976789590
+Time = 0 microseconds
+
+the number of elements 16
+
+Serial   Max = 859061453
+Time = 0 microseconds
+
+Parallel Max = 859061453
+Time = 1 microseconds
+
+builtin Max = 859061453
+Time = 0 microseconds
+
+the number of elements 32
+
+Serial   Max = 884054898
+Time = 0 microseconds
+
+Parallel Max = 884054898
+Time = 0 microseconds
+
+builtin Max = 884054898
+Time = 0 microseconds
+
+the number of elements 64
+
+Serial   Max = 981654243
+Time = 0 microseconds
+
+Parallel Max = 981654243
+Time = 0 microseconds
+
+builtin Max = 981654243
+Time = 0 microseconds
+
+the number of elements 128
+
+Serial   Max = 995621950
+Time = 0 microseconds
+
+Parallel Max = 995621950
+Time = 0 microseconds
+
+builtin Max = 995621950
+Time = 0 microseconds
+
+the number of elements 256
+
+Serial   Max = 995882992
+Time = 0 microseconds
+
+Parallel Max = 995882992
+Time = 1 microseconds
+
+builtin Max = 995882992
+Time = 0 microseconds
+
+the number of elements 512
+
+Serial   Max = 999688833
+Time = 1 microseconds
+
+Parallel Max = 999688833
+Time = 1 microseconds
+
+builtin Max = 999688833
+Time = 1 microseconds
+
+the number of elements 1024
+
+Serial   Max = 995268188
+Time = 1 microseconds
+
+Parallel Max = 995268188
+Time = 2 microseconds
+
+builtin Max = 995268188
+Time = 1 microseconds
+
+the number of elements 2048
+
+Serial   Max = 999412247
+Time = 4 microseconds
+
+Parallel Max = 999412247
+Time = 4 microseconds
+
+builtin Max = 999412247
+Time = 5 microseconds
+
+the number of elements 4096
+
+Serial   Max = 999979437
+Time = 7 microseconds
+
+Parallel Max = 999979437
+Time = 8 microseconds
+
+builtin Max = 999979437
+Time = 6 microseconds
+
+the number of elements 8192
+
+Serial   Max = 999988857
+Time = 8 microseconds
+
+Parallel Max = 999988857
+Time = 8 microseconds
+
+builtin Max = 999988857
+Time = 18 microseconds
+
+the number of elements 16384
+
+Serial   Max = 999986522
+Time = 36 microseconds
+
+Parallel Max = 999986522
+Time = 37 microseconds
+
+builtin Max = 999986522
+Time = 37 microseconds
+
+the number of elements 32768
+
+Serial   Max = 999997011
+Time = 51 microseconds
+
+Parallel Max = 999997011
+Time = 33 microseconds
+
+builtin Max = 999997011
+Time = 71 microseconds
+
+the number of elements 65536
+
+Serial   Max = 999993590
+Time = 111 microseconds
+
+Parallel Max = 999993590
+Time = 148 microseconds
+
+builtin Max = 999993590
+Time = 158 microseconds
+
+the number of elements 131072
+
+Serial   Max = 999999944
+Time = 282 microseconds
+
+Parallel Max = 999999944
+Time = 4997 microseconds
+
+builtin Max = 999999944
+Time = 320 microseconds
+
+the number of elements 262144
+
+Serial   Max = 999997951
+Time = 311 microseconds
+
+Parallel Max = 999997951
+Time = 2398 microseconds
+
+builtin Max = 999997951
+Time = 253 microseconds
+
+the number of elements 524288
+
+Serial   Max = 999997942
+Time = 544 microseconds
+
+Parallel Max = 999997942
+Time = 2321 microseconds
+
+builtin Max = 999997942
+Time = 993 microseconds
+
+the number of elements 1048576
+
+Serial   Max = 999996020
+Time = 2886 microseconds
+
+Parallel Max = 999996020
+Time = 2861 microseconds
+
+builtin Max = 999996020
+Time = 2979 microseconds
+
+the number of elements 2097152
+
+Serial   Max = 999999099
+Time = 3573 microseconds
+
+Parallel Max = 999999099
+Time = 2795 microseconds
+
+builtin Max = 999999099
+Time = 4860 microseconds
+
+the number of elements 4194304
+
+Serial   Max = 999999806
+Time = 5792 microseconds
+
+Parallel Max = 999999806
+Time = 4899 microseconds
+
+builtin Max = 999999806
+Time = 4903 microseconds
+
+the number of elements 8388608
+
+Serial   Max = 999999961
+Time = 8011 microseconds
+
+Parallel Max = 999999961
+Time = 3953 microseconds
+
+builtin Max = 999999961
+Time = 8369 microseconds
+
+the number of elements 16777216
+
+Serial   Max = 999999925
+Time = 18793 microseconds
+
+Parallel Max = 999999925
+Time = 10617 microseconds
+
+builtin Max = 999999925
+Time = 18963 microseconds
+
+the number of elements 33554432
+
+Serial   Max = 999999989
+Time = 34963 microseconds
+
+Parallel Max = 999999989
+Time = 11482 microseconds
+
+builtin Max = 999999989
+Time = 37878 microseconds
+
+the number of elements 67108864
+
+Serial   Max = 999999997
+Time = 90182 microseconds
+
+Parallel Max = 999999997
+Time = 38069 microseconds
+
+builtin Max = 999999997
+Time = 85961 microseconds
+
+avg of sequntial: 6131.7
+
+avg of our code : 3134.63
+
+avg of omp      : 6139.85
+
+sequntial VS omp parallel fuinction = 0.998673
+
+our code  VS sequntial              = 1.95612
+
+our code  VS omp parallel fuinction = 1.95872
